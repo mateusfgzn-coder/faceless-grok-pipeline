@@ -1,0 +1,46 @@
+{
+  "title": "O que é um pipeline de vídeos faceless para o YouTube?",
+  "description": "Um explicativo curto sobre como montar um vídeo faceless para o YouTube a partir de um tema: roteiro, slides por cena, narração em texto-para-fala, legendas gravadas no vídeo e um arquivo com título, descrição e tags para o upload.\n\nEste clipe foi gerado pelo exemplo open-source faceless-grok-pipeline em modo dry-run. Ele não representa um canal publicado nem números de views, inscritos ou receita.\n\nFeito com Python, Pillow, FFmpeg e (no modo ao vivo) a API Grok da xAI.",
+  "tags": [
+    "vídeo faceless",
+    "pipeline youtube",
+    "texto para fala",
+    "ffmpeg",
+    "python",
+    "grok",
+    "xai",
+    "vídeo com ia"
+  ],
+  "scenes": [
+    {
+      "heading": "Vídeos faceless",
+      "narration": "Um vídeo faceless no YouTube é um vídeo em que a pessoa que cria não aparece em câmera. A história é contada com voz, texto e visuais simples.",
+      "on_screen": "Sem câmera. Só voz, texto e visuais."
+    },
+    {
+      "heading": "Começa com um tema",
+      "narration": "O pipeline começa com um tema. O Grok, pela API da xAI, transforma esse tema em um roteiro curto, com título, cenas e texto na tela.",
+      "on_screen": "Tema entra. Roteiro sai."
+    },
+    {
+      "heading": "Dividir em cenas",
+      "narration": "O roteiro é dividido em cenas. Cada cena tem um título curto, uma narração e uma linha de texto que vai aparecer no slide.",
+      "on_screen": "Uma ideia por cena."
+    },
+    {
+      "heading": "Narração",
+      "narration": "Cada cena é lida em voz alta com texto-para-fala. Se a voz pela rede não estiver disponível, o pipeline usa uma trilha local provisória para o vídeo ainda poder ser montado.",
+      "on_screen": "Texto-para-fala por cena."
+    },
+    {
+      "heading": "Vídeo vertical",
+      "narration": "Os slides estáticos são renderizados em 1080 por 1920, o tamanho vertical usado no YouTube Shorts e em feeds parecidos. O FFmpeg encaixa cada slide no áudio e grava as legendas no vídeo.",
+      "on_screen": "1080 por 1920, com legendas."
+    },
+    {
+      "heading": "Pronto para enviar",
+      "narration": "Por fim, o pipeline grava um arquivo JSON com título, descrição e tags para você usar no upload. Este exemplo não inventa views, inscritos ou resultados de canal.",
+      "on_screen": "Título, descrição e tags."
+    }
+  ]
+}
